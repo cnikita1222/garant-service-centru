@@ -1,0 +1,215 @@
+/* Reset și Fonturi */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    background-color: #111; /* Fundal negru */
+    color: #fff; /* Text alb */
+    line-height: 1.6;
+}
+
+h1, h2, h3 {
+    font-family: 'Montserrat', sans-serif;
+    color: #fff;
+    margin-bottom: 15px;
+}
+
+a {
+    color: #fff;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+a:hover {
+    color: #888; /* Gri deschis la hover */
+}
+
+/* Antet (Header) */
+.header {
+    background-color: #000000; /* Fundal negru pur */
+    padding: 1px 1px;
+    display: flex;
+    /* NOU: Centrează conținutul pe orizontală */
+    justify-content: center; 
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+/* NOU: Stiluri pentru containerul și imaginea logo-ului PNG */
+.logo {
+    display: flex;
+    align-items: center;
+    height: 130px; /* Ajută la alinierea antetului */
+}
+
+.logo img {
+    height: 150%; /* Face imaginea să ocupe înălțimea containerului .logo */
+    width: auto;
+}
+/* Sfârșit modificări logo */
+
+
+/* Navigare (Meniu Mobil) */
+.nav-menu {
+    display: none; /* Ascuns implicit pe mobil */
+    flex-direction: column;
+    position: absolute;
+    top: 60px; /* Sub header */
+    right: 0;
+    background-color: #1a1a1a;
+    width: 100%;
+    text-align: center;
+    border-top: 1px solid #111;
+}
+
+.nav-menu.active {
+    display: flex; /* Afișat când meniul este activat */
+}
+
+.nav-menu a {
+    padding: 15px 0;
+    border-bottom: 1px solid #111;
+}
+
+.nav-menu a:last-child {
+    border-bottom: none;
+}
+
+/* Buton Hamburger */
+.hamburger {
+    background: none;
+    border: none;
+    color: #fff;
+    font-size: 24px;
+    cursor: pointer;
+    display: block;
+}
+
+/* Secțiuni Pagină */
+.page-section {
+    padding: 40px 20px;
+    border-bottom: 1px solid #333;
+}
+
+/* Pagina 1: Hero Section */
+.hero-section {
+    background-color: #000;
+}
+
+.hero-image-container {
+    position: relative;
+    margin-bottom: 20px;
+    width: 100%;
+    overflow: hidden;
+}
+
+.hero-image {
+    width: 100%;
+    height: auto;
+    filter: brightness(1) blur(0px); /* Efect de blur și întunecare */
+}
+
+.image-text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: #fff;
+    font-size: 1.8em;
+    font-weight: 700;
+    text-align: center;
+    text-shadow: 2px 2px 4px #000;
+}
+
+.cta-button {
+    display: block;
+    width: 100%;
+    text-align: center;
+    padding: 15px;
+    background-color: #007bff; /* Albastru pentru CTA */
+    color: #fff;
+    font-weight: 700;
+    margin-top: 20px;
+    border-radius: 5px;
+    text-transform: uppercase;
+}
+
+.cta-button:hover {
+    background-color: #0056b3;
+}
+
+/* Pagina 2: Servicii */
+.services-section {
+    background-color: #0a0a0a;
+    text-align: center;
+}
+
+.service-item {
+    background-color: #111;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 5px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.service-item img {
+    width: 100%;
+    height: auto;
+    border-radius: 3px;
+    margin-bottom: 15px;
+}
+
+/* Pagina 3: Contact */
+.contact-section {
+    background-color: #000;
+}
+
+.map-container {
+    width: 100%;
+    height: 300px;
+    margin-bottom: 20px;
+    border: 2px solid #333;
+}
+
+.map-container iframe {
+    width: 100%;
+    height: 100%;
+    border: none;
+}
+
+.contact-details h3 {
+    border-bottom: 1px solid #333;
+    padding-bottom: 5px;
+    margin-top: 15px;
+}
+
+.contact-details p {
+    margin-bottom: 10px;
+}
+
+.contact-details i {
+    margin-right: 10px;
+    color: #007bff; /* Culoare pentru iconițe */
+}
+
+.social-links {
+    display: flex;
+    flex-direction: column;
+    margin-top: 20px;
+}
+
+.social-links a {
+    margin-bottom: 10px;
+    color: #aaa;
+}
+
+.social-links i {
+    color: #fff;
+    font-size: 1.2em;
+}
